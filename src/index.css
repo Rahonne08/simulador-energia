@@ -1,11 +1,1 @@
 @import "tailwindcss";
-
-@theme {
-  --color-cyber-dark: #090d16;
-  --color-cyber-card: #0f172a;
-  --color-cyber-card-border: #1e293b;
-  --color-cyber-cyan: #00f0ff;
-  --color-cyber-blue: #3b82f6;
-  --color-cyber-indigo: #6366f1;
-  --color-cyber-emerald: #10b981;
-}
